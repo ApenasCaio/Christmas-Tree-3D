@@ -19,7 +19,7 @@
 ## ℹ️ Project Overview
 
 ### 📝 Summary
-This project renders a **3D Christmas tree** in the browser using **Three.js**. Decorative ornaments ("baubles") are loaded from a `bolinhas.json` file, where each item defines a 3D position (`x`, `y`, `z`).  
+This project renders a **3D Christmas tree** in the browser using **Three.js**. Decorative ornaments are loaded from a `bolinhas.json` file, where each item defines a 3D position (`x`, `y`, `z`).  
 The scene also features a glowing star, snowfall effect, gift boxes placed under the tree, and a real-time countdown timer to Christmas.
 
 ### 🎯 Purpose
